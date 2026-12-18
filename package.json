@@ -2,7 +2,7 @@
   "name": "rudi-node-storage",
   "author": "Laurent Morin",
   "license": "EUPL-1.2",
-  "version": "2.9.0",
+  "version": "2.9.1",
   "description": "",
   "main": "run-rudinode-storage.js",
   "type": "module",

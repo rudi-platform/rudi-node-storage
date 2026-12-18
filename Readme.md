@@ -256,7 +256,7 @@ All access to the log data require an account with read access.
 You are not supposed to install this driver. But it is a simple nodejs/express project.
 
 ```shell
-$ npm install
+$ npm ci
 ```
 
 ### Tests of CORS requests
